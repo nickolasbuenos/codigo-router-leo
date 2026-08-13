@@ -17,6 +17,10 @@ switch ($uri) {
         require 'pages/contato.php';
         break;
 
+    case '/router/servicos':
+        require 'pages/servicos.php';
+        break;
+
     default:
         http_response_code(404);
         echo "404 - Página não encontrada";
